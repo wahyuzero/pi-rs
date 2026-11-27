@@ -1,0 +1,15 @@
+[package]
+# Execution environment abstractions and daemon framing support for pi-rs.
+name = "pi-env"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+pi-chord = { path = "../pi-chord" }
+pi-durable = { path = "../pi-durable" }
+js-semantics = { path = "../js-semantics" }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true, features = ["preserve_order"] }

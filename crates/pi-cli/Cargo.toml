@@ -1,0 +1,25 @@
+[package]
+# Command-line entry point and local runtime wiring for the `pi` binary.
+name = "pi-cli"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+name = "pi_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pi"
+path = "src/main.rs"
+
+[dependencies]
+pi-tui = { path = "../pi-tui" }
+pi-durable = { path = "../pi-durable" }
+pi-ai = { path = "../pi-ai" }
+pi-chord = { path = "../pi-chord" }
+pi-coding-agent = { path = "../pi-coding-agent" }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }

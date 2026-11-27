@@ -1,0 +1,17 @@
+[package]
+# Durable conversation storage, task scheduling, and tool runtime primitives for pi-rs.
+name = "pi-durable"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+pi-ai = { path = "../pi-ai" }
+pi-chord = { path = "../pi-chord" }
+pi-codemode = { path = "../pi-codemode" }
+pi-telemetry = { path = "../pi-telemetry" }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true, features = ["preserve_order"] }
+unicode-normalization = "0.1"

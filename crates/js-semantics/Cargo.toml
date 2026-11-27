@@ -1,0 +1,11 @@
+[package]
+# Shared JavaScript/ECMA-262 runtime semantics helpers used across pi-rs crates.
+name = "js-semantics"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+serde_json = { workspace = true, features = ["preserve_order"] }

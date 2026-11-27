@@ -1,0 +1,51 @@
+//! Terminal UI rendering, layout, input, and markdown components for pi-rs.
+
+#![forbid(unsafe_code)]
+
+pub mod generated;
+pub mod east_asian_width;
+pub mod unicode_props;
+pub mod rgi_emoji;
+pub mod utils;
+pub mod oklab;
+pub mod terminal_colors;
+pub mod colors;
+pub mod fuzzy;
+pub mod keys;
+pub mod keybindings;
+pub mod word_navigation;
+pub mod wheel_scroll;
+pub mod undo_stack;
+pub mod kill_ring;
+pub mod program_status;
+pub mod stdin_buffer;
+pub mod terminal;
+pub mod component;
+pub mod tui_core;
+pub mod text;
+pub mod spacer;
+pub mod truncated_text;
+pub mod box_component;
+pub mod stack;
+pub mod v_stack;
+pub mod h_stack;
+pub mod terminal_image;
+pub mod scroll_view;
+pub mod layout;
+pub mod jsregex;
+pub mod markdown_lexer;
+pub mod latex;
+pub mod markdown_component;
+pub mod select_list;
+pub mod input;
+pub mod editor;
+pub mod loader;
+pub mod cancellable_loader;
+pub mod mouse_region;
+pub mod tui;
+pub mod tui_main_screen;
+pub mod alt_screen_flash;
+pub mod alt_screen_search;
+pub mod tui_alt_screen;
+pub mod autocomplete;
+pub mod editor_component;
